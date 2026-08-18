@@ -1,0 +1,11 @@
+{
+  "seed": 240826,
+  "dyads": 1500,
+  "dce_tasks_per_person": 8,
+  "stage1_records": 24000,
+  "stage2_records": 24000,
+  "holdout_dyads": 1500,
+  "mean_acceptance_youth": 0.5619166666666666,
+  "mean_acceptance_parent": 0.6795833333333333,
+  "mean_joint_holdout": 0.35133333333333333
+}
